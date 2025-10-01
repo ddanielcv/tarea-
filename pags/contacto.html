@@ -1,0 +1,168 @@
+<!--  -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <title>tarea</title>
+</head>
+
+<body>
+
+  <div class="padre container-fluid">
+    <div class="menu container-fluid">
+      <!------------comienzo menu----------------->
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Menu</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="../index.html">Principal</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  Todos Santos
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <li><a class="dropdown-item" href="../pags/historia_t.html">Historia</a></li>
+                  <li><a class="dropdown-item" href="../pags/costumbres_t.html">Constumbres</a></li>
+                  <li><a class="dropdown-item" href="../pags/gastronomia_t.html">Gastronomia</a></li>
+                   <li><a class="dropdown-item" href="../pags/cuento_t.html">Leyendas y Cuentos</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+                  halloween
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <li><a class="dropdown-item" href="../pags/historia_h.html">Historia</a></li>
+                  <li><a class="dropdown-item" href="../pags/costumbres_h.html">Constumbres</a></li>
+                  <li><a class="dropdown-item" href="../pags/gastronomia_h.html">Gastronomia</a></li>
+                   <li><a class="dropdown-item" href="../pags/cuento_h.html">Leyendas y Cuentos</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../pags/contacto.html">Contactos</a>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!------------fin menu----------------->
+    </div>
+  <div class="contenido container-fluid">
+  <h1 class="mb-4">Sobre el Autor</h1>
+
+  <button type="button" class="btn btn-primary me-2" data-bs-toggle="modal" data-bs-target="#modalBiografia">
+    Biografía
+  </button>
+  <button type="button" class="btn btn-success me-2" data-bs-toggle="modal" data-bs-target="#modalProyectos">
+    Proyectos
+  </button>
+  <button type="button" class="btn btn-warning me-2" data-bs-toggle="modal" data-bs-target="#modalContacto">
+    Contacto
+  </button>
+
+  <div class="modal fade" id="modalBiografia" tabindex="-1" aria-labelledby="modalBiografiaLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalBiografiaLabel">Biografía</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Nopmbre: Dario Daniel  apellidos: Condori Vargas  </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalProyectos" tabindex="-1" aria-labelledby="modalProyectosLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalProyectosLabel">Proyectos</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Ha desarrollado ,  Algunos proyectos : esta pagina.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalContactoLabel">Contacto</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Puedes contactar a Daniel mediante correo electrónico, redes sociales. 
+            </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    <div class="ads container-fluid bg-light py-4">
+      <div class="text-center mb-4">
+        <div style="min-height: 100px;">
+          <img src="../img/ads.jpg" alt="Banner de publicidad" class="img-fluid">
+        </div>
+        <div style="min-height: 100px;">
+          <img src="../img/ads1.jpg" alt="Banner de publicidad" class="img-fluid">
+        </div>
+
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="text-center">
+        <a href="#" class="btn btn-outline-primary me-2" target="_blank">
+          <i class="bi bi-facebook"></i> Facebook
+        </a>
+        <a href="#" class="btn btn-outline-info me-2" target="_blank">
+          <i class="bi bi-twitter-x"></i> Twitter
+        </a>
+        <a href="#" class="btn btn-outline-danger me-2" target="_blank">
+          <i class="bi bi-youtube"></i> YouTube
+        </a>
+        <a href="#" class="btn btn-outline-success" target="_blank">
+          <i class="bi bi-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="pie container-fluid">
+      <h4>Realizado por de Dario Daniel Condori Vargas, 2025 </h2>
+    </div>
+
+  </div>
+  <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

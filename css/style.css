@@ -1,0 +1,43 @@
+.contenido {
+    background-color: #f8f9fa; /* color suave de fondo */
+    padding: 40px 20px;        /* espacio interno */
+    text-align: center;        /* centra el contenido */
+    min-height: 400px;         /* altura mínima para que no se vea vacío */
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #dee2e6; /* separación visual con el pie */
+}
+.padre{
+    background-color: white;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 7fr 2fr;
+    grid-template-rows: 1fr 5fr 1fr;
+}
+.padre .menu{
+    background-color: white;
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+.padre .contenido{
+    background-color: lightblue;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.padre .ads{
+    background-color: lightblue;
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.padre .pie{
+    background-color: lightblue;
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+.pie{
+text-align: center;
+}
+.carousel-img {
+  max-height: 500px; /* altura máxima */
+  object-fit: cover;  /* mantiene proporción y recorta si es necesario */
+}
